@@ -10,9 +10,9 @@
 
 <br/><br/>
 
-<a href="#table-of-contents">
+<p align="center">
   <img src="assets/banner.svg" alt="Awesome Live Streaming Video Infrastructure Banner" width="100%" />
-</a>
+</p>
 
 <p align="center">
   <b>A curated directory of high-performance live media servers, WebRTC SFUs, distributed transcoding pipelines, low-latency streaming engines, and video player SDKs.</b>
