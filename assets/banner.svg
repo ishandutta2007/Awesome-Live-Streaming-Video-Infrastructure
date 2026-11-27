@@ -34,7 +34,7 @@
       <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.4" />
     </filter>
 
-    <style>
+    <style><![CDATA[
       .title-text {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         font-weight: 800;
@@ -54,7 +54,7 @@
         fill: #f8fafc;
       }
       
-      /* Dynamic / Animated elements in background & accents */
+      /* Dynamic / Animated elements in background and accents */
       @keyframes pulseGlow {
         0%, 100% { opacity: 0.35; transform: scale(1); }
         50% { opacity: 0.7; transform: scale(1.08); }
@@ -90,7 +90,7 @@
       .live-dot {
         animation: liveBlink 1.5s ease-in-out infinite;
       }
-    </style>
+    ]]></style>
   </defs>
 
   <!-- Background Base -->
@@ -156,7 +156,7 @@
       Production-grade live media servers, WebRTC SFUs, distributed transcoding pipelines,
     </text>
     <text x="0" y="178" class="subtitle-text">
-      and edge delivery architectures — featuring open-source engines &amp; cloud platforms.
+      and edge delivery architectures — featuring open-source engines and cloud platforms.
     </text>
 
     <!-- Feature Pills / Protocol Badges -->
