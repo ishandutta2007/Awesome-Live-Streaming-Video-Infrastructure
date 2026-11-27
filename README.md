@@ -69,7 +69,7 @@ Commercial, cloud-hosted video APIs, managed live transcoding pipelines, enterpr
 
 ## 🛠️ Open-Source Equivalents & Tools
 
-Free and open-source software (FOSS) media servers, WebRTC SFUs, self-hosted streaming platforms, transcoding engines, and web players. Each category is sorted by GitHub Stars_Count in descending order.
+Free and open-source software (FOSS) media servers, WebRTC SFUs, self-hosted streaming platforms, transcoding engines, and web players. Each category is sorted by GitHub_Stars_Count in descending order.
 
 ### ⚡ High-Performance Live Media Servers (RTMP / SRT / WebRTC / HLS)
 
