@@ -44,31 +44,20 @@ A curated list of top live streaming & video infrastructure platforms, low-laten
 
 ## SaaS/Hosted Platforms
 
+Commercial, cloud-hosted video APIs, managed live transcoding pipelines, enterprise OTT platforms, and real-time WebRTC networks. Sorted by company scale (market cap / valuation / revenue descending).
 
-
-Commercial, cloud-hosted video APIs, managed live transcoding pipelines, enterprise OTT platforms, and real-time WebRTC networks.
-
-
-
-* **[Mux](https://mux.com)** - Developer-first cloud video API for live streaming, just-in-time HLS/DASH encoding, adaptive bitrate delivery, and real-time video analytics.
-
-* **[Livepeer Studio](https://livepeer.studio)** - Decentralized and cloud-hosted live video transcoding and streaming infrastructure powered by a distributed GPU network.
-
-* **[Cloudflare Stream](https://cloudflare.com)** - Serverless live and on-demand video streaming platform integrating ingestion, encoding, storage, and global CDN delivery.
-
-* **[Wowza Video](https://wowza.com)** - Enterprise cloud streaming platform and managed media engine supporting ultra-low-latency WebRTC, SRT, and HLS workflows.
-
-* **[Agora.io](https://agora.io)** - Commercial real-time engagement (RTE) cloud network providing ultra-low-latency interactive live video, voice, and broadcast SDKs.
-
-* **[Twilio Live / Interactive Video](https://twilio.com)** - Cloud API platform for building scalable, interactive live audio/video rooms and low-latency HLS broadcasts.
-
-* **[AWS Elemental MediaLive](https://amazon.com)** - Managed broadcast-grade live video processing service by AWS for encoding high-volume streams into adaptive bitrate outputs.
-
-* **[Dacast](https://dacast.com)** - Commercial B2B live streaming and Video-on-Demand (VOD) hosting platform with white-label HTML5 players and monetization tools.
-
-* **[Vimeo Enterprise](https://vimeo.com)** - Cloud video hosting and live event broadcasting platform featuring enterprise security, analytics, and interactive webinars.
-
-* **[Brightcove](https://brightcove.com)** - Enterprise cloud video platform for media companies and broadcasters offering live streaming, SSAI ad insertion, and OTT delivery.
+| Platform | Scale / Valuation | Starting Paid Tier Pricing | Free Tier / Trial Limits | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Elemental MediaLive](https://amazon.com)** | ~.64T Market Cap (Parent Amazon; AWS revenue ~+/yr) | Pay-as-you-go starting at ~.12/hour for basic SD encoding (input ~.05/hr + output ~.03/hr) | Free tier: 100 GB/month data transfer out across AWS; MediaLive has no permanent free encoding hours (idle resources billed ~.01/hr) | Managed broadcast-grade live video processing service by AWS for encoding high-volume streams into adaptive bitrate outputs. |
+| **[Cloudflare Stream](https://cloudflare.com)** | ~.5B Market Cap (TTM Revenue ~.5B–.9B) | .00/month minimum subscription (includes 1,000 storage mins; delivery at .00/1,000 mins, live ingest at .75/1,000 mins) | Free tier: 100 minutes video storage and 10,000 minutes video delivery per month included on Cloudflare Pro/Business plans | Serverless live and on-demand video streaming platform integrating ingestion, encoding, storage, and global CDN delivery. |
+| **[Twilio Live / Interactive Video](https://twilio.com)** | ~.5B Market Cap (TTM Revenue ~.8B) | Pay-as-you-go starting at .004 per participant minute for Video Group Rooms (.004/recorded min) | Free trial: .50 free trial balance on account signup; first 10 GB/day of media recording cloud storage is free | Cloud API platform for building scalable, interactive live audio/video rooms and low-latency HLS broadcasts. |
+| **[Vimeo Enterprise](https://vimeo.com)** | ~.31B Market Cap (TTM Revenue ~) | Self-serve plans start at /month (Starter billed annually); Enterprise tier is custom-quoted (~+/mo for Studio / custom annual contracts) | Free tier: Free plan includes 3 video uploads and up to 1 GB total storage (Enterprise requires sales demo/trial POC) | Cloud video hosting and live event broadcasting platform featuring enterprise security, analytics, and interactive webinars. |
+| **[Mux](https://mux.com)** | ~.0B Valuation (Series D; ~ est. revenue) | Pay-as-you-go (/mo base; live input starts at .025/min, storage at .0024/min, delivery at .0008/min) or Launch Plan at /month ( credit) | Free tier: 100,000 delivery minutes/month, 10 stored video assets, and /month usage credit on Pay-As-You-Go (VOD testing) | Developer-first cloud video API for live streaming, just-in-time HLS/DASH encoding, adaptive bitrate delivery, and real-time video analytics. |
+| **[Agora.io](https://agora.io)** | ~ Market Cap (TTM Revenue ~) | Pay-as-you-go starting at .59 per 1,000 RTC minutes beyond free monthly allowance | Free tier: 10,000 RTC minutes free every month (voice/video/interactive live streaming), plus 1M signaling messages/month | Commercial real-time engagement (RTE) cloud network providing ultra-low-latency interactive live video, voice, and broadcast SDKs. |
+| **[Brightcove](https://brightcove.com)** | ~ Market Cap (TTM Revenue ~–) | Custom quote-based annual enterprise contracts (typically starting at –,000+/month or ,000+/year) | Free trial: 30-day trial limited to 5 video uploads and basic features; full features require sales demo | Enterprise cloud video platform for media companies and broadcasters offering live streaming, SSAI ad insertion, and OTT delivery. |
+| **[Livepeer Studio](https://livepeer.studio)** | ~ Market Cap (Protocol FDV; ~/yr protocol fees) | Growth Plan starting at /month minimum spend (.33 per 60 transcoding minutes) | Free sandbox tier: 1,000 transcoding minutes per month and 60 storage minutes per month for testing | Decentralized and cloud-hosted live video transcoding and streaming infrastructure powered by a distributed GPU network. |
+| **[Wowza Video](https://wowza.com)** | Private (~–+ est. revenue; backed by Clearhaven Partners) | Starting at /month for pay-as-you-go / one-month plans (or /month annual plans) | Free trial: 30-day free trial limited to 5 stream processing hours, 10 concurrent viewers, 20-min max live stream duration, and 25 GB storage | Enterprise cloud streaming platform and managed media engine supporting ultra-low-latency WebRTC, SRT, and HLS workflows. |
+| **[Dacast](https://dacast.com)** | Private (~– est. revenue; bootstrapped / seed-funded) | Starter Plan starting at /month (billed annually; 2.4 TB bandwidth/year, 500 GB storage) | Free trial: 14-day free trial capped at 10 GB bandwidth, 2 GB storage, and 1 channel | Commercial B2B live streaming and Video-on-Demand (VOD) hosting platform with white-label HTML5 players and monetization tools. |
 
 
 
